@@ -27,9 +27,11 @@
 // #define VOICE_MODULE_SAMPLE
 String customizedCmdList[] = {
   // "rg",
-  "fl",  // learn skill with feedback servos
-  "fr",  // replay skill learned with feedback servos
-  "fF",  // movement follower demo with feedback servos
+  // Desactivadas para dejar los diez slots libres para los comandos en espanol.
+  // Solo sirven con servos con realimentacion.
+  // "fl",  // learn skill with feedback servos
+  // "fr",  // replay skill learned with feedback servos
+  // "fF",  // movement follower demo with feedback servos
 #ifdef BITTLE
 #ifdef ROBOT_ARM
   "kpickF",                          // pick front 捡起来
@@ -43,18 +45,17 @@ String customizedCmdList[] = {
   "ktossF",                          // toss front 前抛
   "qc-2:0>kclap:1000>kpickF:1000>",  // calibrate arm (for QA) 校准(工厂用)
 #else
-  "kpu1",                                                                  // single-handed pushups
-  "m0 80 0 -80 0 0",                                                       // wave head
-  "kmw",                                                                   // moonwalk
-  "b14,8,14,8,21,8,21,8,23,8,23,8,21,4,19,8,19,8,18,8,18,8,16,8,16,8,14,4,\
-  21,8,21,8,19,8,19,8,18,8,18,8,16,4,21,8,21,8,19,8,19,8,18,8,18,8,16,4,\
-  14,8,14,8,21,8,21,8,23,8,23,8,21,4,19,8,19,8,18,8,18,8,16,8,16,8,14,4",  // twinkle star
-  "T",                                                                     // call the last skill data sent by the Skill Composer
-  "6th",
-  "7th",
-  "8th",
-  "9th",
-  "10th"  // define up to 10 customized commands.
+  // Comandos de voz en espanol - grabar en este orden exacto:
+  "ksit",             // 1. "sientate"   - se sienta
+  "khi",              // 2. "saluda"     - levanta una pata para saludar
+  "kzz",              // 3. "a dormir"   - se echa a dormir
+  "kwkF",             // 4. "camina"     - camina hacia adelante
+  "kmw",              // 5. "baila"      - moonwalk
+  "kpu",              // 6. "haz pesas"  - flexiones
+  "kcmh",             // 7. "ven"        - ven aqui
+  "kbalance",         // 8. "quieto"     - se queda quieto en equilibrio
+  "kstr",             // 9. "estirate"   - se estira
+  "m0 80 0 -80 0 0"   // 10. "hola"      - mueve la cabeza de lado a lado
 #endif
 #elif defined NYBBLE
   "kluckyL",   // lucky cat 招财猫
